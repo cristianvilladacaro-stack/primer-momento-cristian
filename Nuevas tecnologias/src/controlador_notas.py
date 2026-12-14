@@ -1,4 +1,3 @@
-from colorama import Fore, Style, init
 def mostrar_menu():
     print("\n===== REGISTRO ACADEMICO =====")
     print("1. Registrar estudiante")
@@ -17,14 +16,14 @@ def registrar_estudiante(estudiantes):
         print("El estudiante ya esta registrado")
     else:
         estudiantes[nombre] = []
-        print(Fore.GREEN + "Estudiante registrado correctamente")
+        print("Estudiante registrado correctamente")
 
 
 def registrar_nota(estudiantes):
     nombre = input("Nombre del estudiante: ").lower().strip()
 
     if nombre not in estudiantes:
-        print(Fore.RED + "El estudiante no esta registrado")
+        print("El estudiante no esta registrado")
         return
 
     nota = float(input("Ingrese la nota (0.0 a 5.0): "))
